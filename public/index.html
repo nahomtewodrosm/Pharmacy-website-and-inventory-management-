@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MediCare Pharmacy</title><link rel="stylesheet" href="/style.css"></head><body>
+<header><h1>💊 MediCare Pharmacy</h1><nav><a href="#medicines">Medicines</a><a href="#contact">Contact</a><a href="/admin">Admin</a></nav></header>
+<main>
+<section id="medicines"><h2>Available Medicines</h2>
+<input id="search" placeholder="Search by name or category…" style="margin-bottom:12px">
+<div id="list" class="grid"></div></section>
+<section id="contact"><h2>Request a Medicine / Check Availability</h2>
+<form id="msgForm">
+<div><label>Your name</label><input name="name" required></div>
+<div><label>Phone or email</label><input name="contact" required></div>
+<div><label>Type</label><select name="type"><option value="availability">Check availability</option><option value="request">Request medicine</option></select></div>
+<div><label>Medicine</label><input name="medicine"></div>
+<div class="full"><label>Message</label><textarea name="message" rows="3" required></textarea></div>
+<div><button>Send to pharmacy</button></div></form>
+<div id="sent" class="msg"></div></section>
+<section><h2>Check Reply from Pharmacy</h2>
+<form id="checkForm"><div><label>Message #</label><input name="id" required></div><div><label>Code</label><input name="code" required></div><div><button>Check reply</button></div></form>
+<div id="reply" class="msg"></div></section>
+</main><script src="/app.js"></script></body></html>
